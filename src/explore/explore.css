@@ -1,0 +1,10 @@
+.ex-page { min-height: 100vh; background: #f5f7fa; color: #1d2939; font-family: Inter, Arial, sans-serif; }
+.ex-nav { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; padding: 14px 20px; background: #fff; border-bottom: 1px solid #ddd; }
+.ex-nav a { color: #1769aa; text-decoration: none; }
+.ex-nav a.active { font-weight: 700; text-decoration: underline; }
+.ex-nav .ex-back { margin-left: auto; }
+.ex-main { max-width: 700px; margin: 0 auto; padding: 20px; }
+.ex-main input, .ex-main select { display: block; box-sizing: border-box; width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 6px; }
+.ex-main button { padding: 8px 16px; border: 0; border-radius: 6px; background: #1769aa; color: #fff; cursor: pointer; }
+.ex-card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin: 12px 0; }
+.ex-error { color: #b42318; }

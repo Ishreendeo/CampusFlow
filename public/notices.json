@@ -1,0 +1,7 @@
+[
+  { "id": 1, "title": "Mid-semester exam form", "text": "Submit your exam form on time to get your admit card.", "from": "Examination Cell" },
+  { "id": 2, "title": "Library books return", "text": "Return all issued books before the semester ends.", "from": "Library" },
+  { "id": 3, "title": "Placement orientation", "text": "All students are invited. Carry your college ID.", "from": "Training & Placement" },
+  { "id": 4, "title": "Sports meet entries open", "text": "Give your name to the sports office.", "from": "Sports Department" },
+  { "id": 5, "title": "Fee payment reminder", "text": "Pay pending fees to avoid a late fine.", "from": "Accounts" }
+]

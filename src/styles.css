@@ -3100,3 +3100,15 @@ input:focus, select:focus, textarea:focus { outline:2px solid #b8cbd8 !important
   .simple-home-header { padding: 16px 20px; }
   .simple-home-header .brand-title { font-size: 1.4rem; }
 }
+
+/* Added for the final evaluation: link from Quick tools to the new Explore pages. */
+.cpulse-explore-link { display: block; margin: 14px 0 0; padding: 10px 12px; border: 1px solid #d7e0e7; border-radius: 7px; background: #f5f8fb; color: #174d78; font-size: 12px; font-weight: 600; text-decoration: none; text-align: center; }
+.cpulse-explore-link:hover { background: #eaf1f6; }
+
+/* Round photos for student and teacher */
+.student-id-photo, .student-info-photo, .avatar, .large-avatar { border-radius: 50% !important; overflow: hidden; padding: 0 !important; }
+.round-photo { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+
+/* Fix: white box in student sidebar and hidden 82% card */
+.sidebar .student-nav { background: transparent !important; border: 0 !important; }
+#studentView .hero-stat-card { background: #17456b !important; }
